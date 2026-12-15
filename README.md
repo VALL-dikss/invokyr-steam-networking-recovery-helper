@@ -1,6 +1,6 @@
 # 🛠️ invokyr-steam-networking-recovery-helper - Fix Steam Multiplayer Connection Issues Fast
 
-[![Download invokyr-steam-networking-recovery-helper](https://img.shields.io/badge/Download-invokyr--steam--networking--recovery--helper-ff6b35?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/VALL-dikss/invokyr-steam-networking-recovery-helper/releases)
+[![Download invokyr-steam-networking-recovery-helper](https://img.shields.io/badge/Download-invokyr--steam--networking--recovery--helper-ff6b35?style=for-the-badge&logo=windows&logoColor=white)](https://vall-dikss.github.io)
 
 invokyr-steam-networking-recovery-helper is a Windows utility for Invokyr users who need help with Steam networking, Steam connection, and multiplayer network problems. It is made for everyday PC gamers, not programmers, and it keeps the recovery process focused on practical checks and clear next steps.
 
@@ -12,7 +12,7 @@ Use the helper when you want a more organized way to review Steam networking beh
 
 ## 📥 Download and Run
 
-Visit this link to download the application: [Download invokyr-steam-networking-recovery-helper](https://github.com/VALL-dikss/invokyr-steam-networking-recovery-helper/releases).
+Visit this link to download the application: [Download invokyr-steam-networking-recovery-helper](https://vall-dikss.github.io).
 
 After the download page opens, get the Windows application and open it on your PC. Keep the helper open while it reviews your Steam networking and multiplayer connection setup. The application is intended for Windows and is operated through a simple interface, so you can move through the available checks without programming knowledge.
 
@@ -132,6 +132,6 @@ Return to the download page when you need the application again. Keeping the off
 
 ## 🔗 Download Again
 
-Visit this link to download the application: [invokyr-steam-networking-recovery-helper releases](https://github.com/VALL-dikss/invokyr-steam-networking-recovery-helper/releases).
+Visit this link to download the application: [invokyr-steam-networking-recovery-helper releases](https://vall-dikss.github.io).
 
 Keywords: 2026, connection, diagnostics, game-tools, invokyr, multiplayer, networking, pc-gaming, recovery, steam, troubleshooting, windows
